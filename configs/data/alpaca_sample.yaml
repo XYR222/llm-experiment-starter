@@ -1,0 +1,6 @@
+name: alpaca_sample
+path: data/processed/alpaca_sample.jsonl
+version: fill-me
+data_hash: fill-me
+text_field: text
+max_samples: 1000

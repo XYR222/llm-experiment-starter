@@ -1,0 +1,6 @@
+name: qwen25_05b
+model_name_or_path: Qwen/Qwen2.5-0.5B
+revision: main
+torch_dtype: bfloat16
+trust_remote_code: true
+max_length: 1024

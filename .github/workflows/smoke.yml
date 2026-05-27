@@ -1,0 +1,23 @@
+name: smoke
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  toy-workflow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install hydra-core omegaconf numpy wandb ruff
+      - run: ruff check src scripts
+      - run: python src/train_toy.py experiment.name=ci_smoke tracking.mode=offline
+      - run: |
+          RUN_DIR=$(ls -td outputs/runs/*ci_smoke* | head -n 1)
+          python src/evaluate_toy.py "$RUN_DIR"
+          python scripts/make_report.py "$RUN_DIR"
+          python scripts/check_run.py "$RUN_DIR"

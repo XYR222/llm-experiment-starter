@@ -1,0 +1,5 @@
+name: toy_general
+metrics:
+  - accuracy
+  - loss
+save_predictions: true

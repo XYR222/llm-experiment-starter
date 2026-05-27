@@ -1,0 +1,5 @@
+provider: wandb
+project: llm-experiment-starter
+entity: null
+mode: offline
+log_artifacts: true

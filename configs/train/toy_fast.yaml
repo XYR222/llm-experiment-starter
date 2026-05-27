@@ -1,0 +1,4 @@
+name: toy_fast
+learning_rate: 0.1
+epochs: 25
+batch_size: 16

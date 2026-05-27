@@ -1,0 +1,6 @@
+name: toy_binary
+num_train: 96
+num_eval: 32
+noise: 0.15
+version: v1
+path: generated://toy_binary

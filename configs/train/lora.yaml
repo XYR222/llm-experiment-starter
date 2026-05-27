@@ -1,0 +1,14 @@
+name: lora
+method: sft_lora
+learning_rate: 2e-4
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+num_train_epochs: 1
+warmup_ratio: 0.03
+max_steps: -1
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules:
+  - q_proj
+  - v_proj

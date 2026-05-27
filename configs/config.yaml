@@ -1,0 +1,28 @@
+defaults:
+  - model: toy_linear
+  - data: toy_binary
+  - train: toy_fast
+  - eval: toy_general
+  - tracking: wandb
+  - override hydra/job_logging: disabled
+  - override hydra/hydra_logging: disabled
+  - _self_
+
+seed: 42
+output_dir: outputs/runs
+project_name: llm-experiment-starter
+
+experiment:
+  name: demo_toy_run
+  owner: ray
+  task: toy
+  method: logistic_regression
+  tags:
+    - smoke-test
+
+hydra:
+  run:
+    dir: .
+  output_subdir: null
+  job:
+    chdir: false

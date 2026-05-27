@@ -1,0 +1,3 @@
+display_name: LLM Research Workflow
+short_description: Reproducible LLM experiment workflow.
+default_prompt: Set up or run an LLM research experiment with Hydra configs, W&B tracking, saved run artifacts, and Markdown reports.
